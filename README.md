@@ -19,7 +19,7 @@
 
 ## Download and install
 
-1. Open **[Releases](../../releases/latest)** and download `YouTubeAIStudio-Setup-<version>.exe`.
+1. Open **[Releases](../../releases/latest)** and download `YouTubeAIStudio-Setup.exe`.
 2. Run it. It installs for your Windows user (no administrator needed) and sets up Ollama, FFmpeg, a Piper voice and a starter AI model. This can take several minutes and needs internet.
 3. Open **YouTube AI Studio** and follow the **Start here** page.
 
